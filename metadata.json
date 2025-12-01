@@ -1,0 +1,5 @@
+{
+  "name": "JokeBench AI",
+  "description": "A Neo-Brutalist benchmark tool for testing AI humor capabilities using Gemini Flash Lite.",
+  "requestFramePermissions": []
+}
